@@ -1,0 +1,30 @@
+{
+  "name": "projeto-sorteio",
+  "version": "1.0.0",
+  "description": "Projeto criado para praticar conhecimentos adquiridos em: Git, GitHub, uso do Terminal e Node.js",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx ./src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ferdsleite/projeto-sorteio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ferdsleite/projeto-sorteio/issues"
+  },
+  "homepage": "https://github.com/ferdsleite/projeto-sorteio#readme",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/terminal-kit": "^2.5.7",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "terminal-kit": "^3.1.2"
+  }
+}

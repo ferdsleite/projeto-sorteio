@@ -1,0 +1,8 @@
+# macOS system files
+.DS_Store
+
+# dependencies
+node_modules/
+
+# IDE
+.vscode
